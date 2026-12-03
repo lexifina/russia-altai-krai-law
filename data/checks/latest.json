@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:12:43Z",
+ "generated": "2026-12-03T06:12:19Z",
  "latest": {
   "pravo-altai-krai|russia/altai-krai/acts": {
    "attempt": 1,
@@ -13,37 +13,25 @@
    },
    "census": {
     "checked": 1384,
-    "current": 1377,
+    "current": 1384,
     "gone": 0,
-    "held": 1377,
-    "newest_in_repo": "2026-11-06",
-    "pending": 7,
-    "repo": 1377,
+    "held": 1384,
+    "newest_in_repo": "2026-12-01",
+    "pending": 0,
+    "repo": 1384,
     "source_in_scope": 1384
    },
-   "check_id": "ru-pravo-altai-krai-20261202T051642Z",
-   "commits": {
-    "count": 2,
-    "from": "aca718ba51c40b22b6b650e6f29f79128f52f97b",
-    "to": "9696e5e1571a0cf4b3c25395ee4f4d256ce0934c"
-   },
+   "check_id": "ru-pravo-altai-krai-20261203T051346Z",
+   "commits": null,
    "corpus": "russia/altai-krai/acts",
    "error": null,
-   "finished": "2026-12-02T05:17:35Z",
+   "finished": "2026-12-03T05:14:21Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region22: 1384 law-type documents listed (every page read); 1377 held here; 7 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region22: 1384 law-type documents listed (every page read); 1384 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "2200202612010001",
-     "2200202612010003",
-     "2200202612010004",
-     "2200202612010006",
-     "2200202612010007",
-     "2200202612010009",
-     "2200202612010010"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -51,34 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "2200202612010001",
-     "2200202612010003",
-     "2200202612010004",
-     "2200202612010006",
-     "2200202612010007",
-     "2200202612010009",
-     "2200202612010010"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1384 law-type documents in block region22; newest published 2026-12-01",
    "source": "pravo-altai-krai",
-   "started": "2026-12-02T05:16:42Z",
+   "started": "2026-12-03T05:13:46Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261202-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
