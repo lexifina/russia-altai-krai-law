@@ -1,6 +1,6 @@
 # Altai Krai: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 16 versions, from 2026-02-05 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region22>
+Законы 2026 · 17 versions, from 2026-02-05 (latest in force: 2026-12-03) · <http://publication.pravo.gov.ru/documents/block/region22>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -84,4 +84,8 @@
 | Закон № 8-ЗС | [8-zs.md](8-zs.md) | 1 | 2026-03-05 |
 | Закон № 80-ЗС | [80-zs.md](80-zs.md) | 1 | 2026-12-01 |
 | Закон № 81-ЗС | [81-zs.md](81-zs.md) | 1 | 2026-12-01 |
+| Закон № 82-ЗС | [82-zs.md](82-zs.md) | 1 | 2026-12-03 |
+| Закон № 83-ЗС | [83-zs.md](83-zs.md) | 1 | 2026-12-03 |
+| Закон № 84-ЗС | [84-zs.md](84-zs.md) | 1 | 2026-12-03 |
+| Закон № 85-ЗС | [85-zs.md](85-zs.md) | 1 | 2026-12-03 |
 | Закон № 9-ЗС | [9-zs.md](9-zs.md) | 1 | 2026-03-05 |
