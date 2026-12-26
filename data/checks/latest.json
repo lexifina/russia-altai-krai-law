@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:06:53Z",
+ "generated": "2026-12-26T21:11:29Z",
  "latest": {
   "pravo-altai-krai|russia/altai-krai/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-altai-krai-20261222T150406Z",
+   "check_id": "ru-pravo-altai-krai-20261226T210917Z",
    "commits": null,
    "corpus": "russia/altai-krai/acts",
    "error": "RuntimeError: russia-altai-krai-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:04:08Z",
+   "finished": "2026-12-26T21:09:18Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-altai-krai",
-   "started": "2026-12-22T15:04:06Z",
+   "started": "2026-12-26T21:09:17Z",
    "unexplained": 0,
    "verify": null
   }
